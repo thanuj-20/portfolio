@@ -13,7 +13,7 @@ export const skills: SkillCategory[] = [
   {
     title: "Backend",
     icon: "server",
-    skills: ["Python", "FastAPI", "Express", "REST APIs"]
+    skills: ["Python", "FastAPI", "REST APIs"]
   },
   {
     title: "Databases",
@@ -23,7 +23,7 @@ export const skills: SkillCategory[] = [
   {
     title: "Cloud & DevOps",
     icon: "cloud",
-    skills: ["Kubernetes", "CI/CD", "GitHub Actions", "Google Cloud"]
+    skills: ["Kubernetes", "GitHub Actions", "Google Cloud"]
   },
   {
     title: "AI & ML",
