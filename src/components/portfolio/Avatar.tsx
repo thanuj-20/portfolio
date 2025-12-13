@@ -1,5 +1,4 @@
 import { profile } from "@/data/profile";
-import profileImg from "@/assets/thanuj.jpg";
 
 export const Avatar = () => {
   return (
@@ -11,7 +10,7 @@ export const Avatar = () => {
           {/* Avatar image container */}
           <div className="w-full h-full rounded-full overflow-hidden flex items-center justify-center">
             <img
-              src={profileImg}
+              src="/thanuj-icon.png"
               alt="Thanuj Reddy"
               className="w-full h-full rounded-full object-cover border-2 border-[#1B9CFF]"
             />
