@@ -1,4 +1,5 @@
 import { Navbar } from "@/components/portfolio/Navbar";
+import { AvatarIntro } from "@/components/portfolio/AvatarIntro";
 import { Hero } from "@/components/portfolio/Hero";
 import { About } from "@/components/portfolio/About";
 import { Skills } from "@/components/portfolio/Skills";
@@ -19,6 +20,7 @@ const Index = () => {
       <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
         <Navbar />
         <main>
+          <AvatarIntro />
           <Hero />
           <About />
           <Skills />

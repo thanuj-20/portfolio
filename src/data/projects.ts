@@ -41,7 +41,7 @@ export const projects: Project[] = [
       "Bringing clarity to machine learning experiments by enabling structured experimentation, agent workflows, and clean execution pipelines.",
     tags: [
       "Agents",
-      "Pipeline",
+      "Pipelines",
       "React",
       "Tailwind CSS"
     ],

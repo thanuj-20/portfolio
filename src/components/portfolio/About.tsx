@@ -22,7 +22,7 @@ export const About = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="rounded-2xl p-8 md:p-12 glass-card border border-slate-800"
+            className="rounded-2xl p-8 md:p-12 glass-card border border-border/30"
           >
             {/* Split the long bio into readable paragraphs */}
             {[
@@ -33,7 +33,7 @@ export const About = () => {
             ].map((text, idx) => (
               <p
                 key={idx}
-                className="mb-4 md:mb-6 text-base md:text-lg leading-relaxed text-slate-300 max-w-[80ch] mx-auto"
+                className="mb-4 md:mb-6 text-base md:text-lg leading-relaxed text-muted-foreground max-w-[80ch] mx-auto"
               >
                 {text}
               </p>
