@@ -9,7 +9,7 @@ export const AvatarIntro = () => {
   return (
     <section className="relative flex items-center justify-center min-h-screen bg-background">
       {/* Greeting */}
-      <div className="absolute top-20 text-center">
+      <div className="absolute top-28 text-center">
         <h1 className="text-5xl md:text-6xl font-bold text-foreground">
           Hi there! 👋
         </h1>
@@ -29,7 +29,7 @@ export const AvatarIntro = () => {
             loop
             muted
             playsInline
-            className="w-96 h-96 object-contain"
+            className="w-[28rem] h-[28rem] object-contain"
           />
         </div>
 

@@ -64,15 +64,15 @@ export const Navbar = () => {
         `fixed top-0 left-0 right-0 z-50 transition-all duration-300 ` +
         (isDark
           ? (isScrolled
-              ? "bg-[#020308]/90 backdrop-blur-xl border-b border-slate-800 text-slate-100"
-              : "bg-[#020308]/95 text-slate-100")
+              ? "bg-[#020308]/70 backdrop-blur-md text-slate-100"
+              : "bg-[#020308]/60 backdrop-blur-sm text-slate-100")
           : (isScrolled
-              ? "bg-white/90 backdrop-blur-xl border-b border-slate-200 text-slate-900"
-              : "bg-white/95 text-slate-900"))
+              ? "bg-white/70 backdrop-blur-md text-slate-900"
+              : "bg-white/60 backdrop-blur-sm text-slate-900"))
       }
     >
       <div className="max-w-6xl mx-auto px-4 md:px-8">
-        <div className="flex items-center justify-between h-16 md:h-20">
+        <div className="flex items-center justify-between h-14 md:h-16">
           {/* Logo */}
           <a href="#home" className="text-xl md:text-2xl font-bold">
             <span className="gradient-text">{profile.name}</span>
@@ -85,7 +85,7 @@ export const Navbar = () => {
               <a
                 key={link.name}
                 href={link.href}
-                className="px-4 py-2 text-sm text-muted-foreground hover:text-foreground transition-colors relative group"
+                className="px-4 py-2 text-base text-muted-foreground hover:text-foreground transition-colors relative group"
               >
                 {link.name}
                 <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-primary group-hover:w-3/4 transition-all duration-300" />
@@ -131,8 +131,8 @@ export const Navbar = () => {
             className={
               "md:hidden backdrop-blur-xl " +
               (isDark
-                ? "bg-[#020308]/95 border-b border-slate-800 text-slate-100"
-                : "bg-white/95 border-b border-slate-200 text-slate-900")
+                ? "bg-[#020308]/80 backdrop-blur-md text-slate-100"
+                : "bg-white/80 backdrop-blur-md text-slate-900")
           }
           >
             <div className="px-4 py-4 space-y-1">
